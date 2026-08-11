@@ -1,0 +1,6 @@
+fastapi>=0.141,<1
+uvicorn[standard]>=0.52,<1
+litellm>=1.96,<2
+tiktoken>=0.13,<1
+python-dotenv>=1.0,<2
+requests>=2.32,<3
